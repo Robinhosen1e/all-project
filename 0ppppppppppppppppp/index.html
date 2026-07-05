@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VogueWear — Elevate Your Style</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">VogueWear</a>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="contact.html">Contact</a>
+        <button class="cart-btn" aria-label="Open cart">
+          <span class="cart-count">0</span>
+          🛍️
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Elevate your style</h1>
+          <p>Minimal silhouettes, premium fabrics, and timeless design—crafted for everyday confidence.</p>
+          <a class="btn btn-primary" href="products.html">Shop new arrivals</a>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=1200&auto=format&fit=crop" alt="Model wearing minimalist outfit" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured picks</h2>
+          <a class="link" href="products.html">View all</a>
+        </div>
+        <div class="grid products-grid" id="featured-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <section class="banner">
+      <div class="container banner-inner">
+        <h3>Members get 10% off first order</h3>
+        <form class="inline-form" id="newsletter-form">
+          <input type="email" name="email" placeholder="Your email" required />
+          <button class="btn btn-secondary" type="submit">Join</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>VogueWear</h4>
+        <p>Designed in Sylhet—made for the world.</p>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <ul class="footer-links">
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul class="footer-links">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">Pinterest</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© 2026 VogueWear. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Your bag</h3>
+      <button class="close-cart" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cart-total">$0.00</strong>
+      </div>
+      <button class="btn btn-primary" disabled id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+</body>
+</html>

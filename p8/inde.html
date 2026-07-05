@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js</title>
+    <style>
+        .comment{
+            background-color: #0c8cbe;
+            padding: 20px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+        }
+    </style>
+        
+</head>
+<body>
+    <section>
+        <div id="comments">
+            <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero quae eligendi, consequuntur animi excepturi vitae odio dolorum molestias dolor magnam corporis minus delectus nesciunt provident quos recusandae cupiditate debitis adipisci.</p>
+
+            <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero quae eligendi, consequuntur animi excepturi vitae odio dolorum molestias dolor magnam corporis minus delectus nesciunt provident quos recusandae cupiditate debitis adipisci.</p>
+            
+            <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero quae eligendi, consequuntur animi excepturi vitae odio dolorum molestias dolor magnam corporis minus delectus nesciunt provident quos recusandae cupiditate debitis adipisci.</p>
+        </div>
+
+        <textarea name="" id="text-box" cols="60" rows="6"></textarea> <br> <br>
+        <button id="add-comment">Add Comment</button>
+    </section>
+    <script>
+        document.getElementById('add-comment')
+        .addEventListener('click', function(){
+            
+            const textBox = document.getElementById('text-box')
+            const comment = textBox.value
+
+            const commentsDiv = document.getElementById('comments')
+            const newComment = document.createElement('p')
+            newComment.classList.add('comment')
+            newComment.innerText = comment
+            commentsDiv.appendChild(newComment)
+            textBox.value = '';
+            if(comment === ''){
+                alert('Please enter a comment')
+            }
+        })
+    </script>
+
+    <script src="js/in.js"></script>
+</body>
+</html>

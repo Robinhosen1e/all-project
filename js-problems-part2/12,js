@@ -1,0 +1,26 @@
+function analyzeText(text) {
+  // ইনপুট string না হলে
+  if (typeof text !== "string") {
+    return "Invalid";
+  }
+
+  // শব্দগুলো আলাদা করা
+  const words = text.split(" ");
+
+  // সবচেয়ে লম্বা শব্দ বের করা
+  let longestWord = "";
+  for (let word of words) {
+    if (word.length > longestWord.length) {
+      longestWord = word;
+    }
+  }
+
+  // স্পেস বাদ দিয়ে মোট ক্যারেক্টার সংখ্যা
+  
+
+  // রেজাল্ট object
+  return {
+    longwords: longestWord,
+    token: totalCharacters
+  };
+}

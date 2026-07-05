@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "@gravity-ui/icons": "^2.18.0",
+    "daisyui": "^5.5.19"
+  },
+  "dependencies": {
+    "@heroui/react": "^3.0.5",
+    "@heroui/styles": "^3.0.5"
+  }
+}

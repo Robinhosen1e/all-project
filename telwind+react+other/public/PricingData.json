@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": "$20/month",
+    "description": "Perfect for beginners who want to start their fitness journey.",
+    "features": [
+      "Access to gym equipment",
+      "Locker room access",
+      "1 free fitness assessment",
+      "Basic workout guidance",
+      "Access to cardio section",
+      "Free WiFi",
+      "Mobile app access"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "popular": true,
+    "price": "$40/month",
+    "description": "Best for regular users who want more support and classes.",
+    "features": [
+      "All Basic features",
+      "Access to group classes",
+      "Free diet plan",
+      "2 personal training sessions",
+      "Strength training area access",
+      "Monthly progress tracking",
+      "Nutrition consultation",
+      "Priority locker access"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": "$70/month",
+    "description": "Advanced plan for full fitness experience with premium facilities.",
+    "features": [
+      "All Standard features",
+      "Unlimited personal training",
+      "24/7 gym access",
+      "Sauna & spa access",
+      "VIP lounge access",
+      "Personalized workout plan",
+      "Daily progress tracking",
+      "Recovery & massage service",
+      "Dedicated fitness coach",
+      "Priority customer support"
+    ]
+  }
+]

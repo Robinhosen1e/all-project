@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .conteainer{
+            display: grid;
+            gap: 10px;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(3, 200px) 50px 50px;
+        }
+        .box{
+            padding: 10px;
+            background-color: aquamarine;
+        }
+        .vimg{
+            grid-row: span 5;
+        }
+        .omg{
+            grid-column: span 3;
+        }
+    </style>
+</head>
+<body>
+    <div class="conteainer">
+        <div class="box vimg">boi1</div>
+        <div class="box">boi2</div>
+        <div class="box">boi3</div>
+        <div class="box">boi4</div>
+        <div class="box">boi5</div>
+        <div class="box">boi6</div>
+        <div class="box">boi7</div>
+        <div class="box">boi8</div>
+        <div class="box">boi9</div>
+        <div class="box">boi10</div>
+        <div class="box omg">boi11</div>
+        <div class="box omg">boi12</div>
+    </div>
+</body>
+</html>
